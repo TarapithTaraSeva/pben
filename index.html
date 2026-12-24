@@ -354,7 +354,7 @@ fbq('track', 'PageView');
         </div>
 
         <div class="pt-3 space-y-3">
-          <button type="button" id="payBtn" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3.5 rounded-xl shadow transition-colors">পেমেন্ট করে মা তারার চরণে আপনার পুজো পাঠিয়ে দিন</button>
+          <button type="button" id="payBtn" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3.5 rounded-xl shadow transition-colors">পেমেন্ট করে মা তারার চরণে পুজো পাঠিয়ে দিন</button>
           <button type="button" id="backBtn" class="w-full bg-white hover:bg-amber-50 border border-amber-300 text-amber-900 font-semibold py-2.5 rounded-xl transition-colors">← ফিরে যান</button>
         </div>
       </div>
@@ -779,7 +779,7 @@ function selectPuja(key){
   // Puja 3 (₹301) has no Prasad delivery -> direct payment from this screen
   if(key==='puja3'){
     if(step1Badge) step1Badge.textContent='';
-    nextBtn.textContent='পেমেন্ট করে মা তারার চরণে আপনার পুজো পাঠিয়ে দিন';
+    nextBtn.textContent='পেমেন্ট করে মা তারার চরণে পুজো পাঠিয়ে দিন';
     nextHint.textContent="";
   } else {
     if(step1Badge) step1Badge.textContent='ধাপ 1 / 2';
