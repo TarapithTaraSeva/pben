@@ -108,6 +108,48 @@ input,select,textarea{font-size:17.5px}
 #nextBtn,#payBtn,#trackBtn,#backBtn,#customAlertOkBtn,#customAlertCancelBtn{font-size:17.5px}
 #policyContent{font-size:16px!important}
 @media(max-width:640px){.trust-item{font-size:13px;padding:7px 8px}}
+
+/* ===== New info sections ===== */
+#pujaCards{scroll-margin-top:64px}
+body.address-open #infoWrap{display:none}
+.info-nav{position:sticky;top:52px;z-index:35;display:flex;gap:4px;overflow-x:auto;padding:5px 6px;margin:0 0 10px;background:rgba(255,248,235,.55);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(236,217,172,.45);border-radius:999px;box-shadow:0 6px 18px rgba(109,16,32,.07);scrollbar-width:none;opacity:0;transform:translateY(-8px);pointer-events:none;transition:opacity .55s ease,transform .55s ease}
+.info-nav::-webkit-scrollbar{display:none}
+.info-nav.show{opacity:1;transform:none;pointer-events:auto}
+.info-nav a{flex:0 0 auto;position:relative;font-size:12px;font-weight:500;letter-spacing:.2px;color:#6d1020;background:rgba(255,255,255,.55);border:1px solid transparent;padding:4px 10px 5px;border-radius:999px;white-space:nowrap;transition:all .45s ease}
+.info-nav a.active{background:linear-gradient(90deg,#6d1020,#8a1c2e);color:#f0d27a;border-color:rgba(227,200,120,.9);box-shadow:0 3px 10px rgba(109,16,32,.25),0 0 10px rgba(212,175,55,.6)} .info-nav a.active::after{content:'';position:absolute;left:18%;right:18%;bottom:3px;height:2px;border-radius:99px;background:linear-gradient(90deg,transparent,#f0d27a,transparent)}
+.info-sec{background:linear-gradient(180deg,#fff,#fffaf0);border:1px solid #f1e2bd;border-radius:18px;box-shadow:0 10px 30px rgba(109,16,32,.07);padding:22px 18px;margin-bottom:16px;scroll-margin-top:112px}
+.info-sec h2{font-size:21px;font-weight:700;color:#6d1020;text-align:center;line-height:1.45}
+.info-sec h2::after{content:"";display:block;width:56px;height:3px;margin:10px auto 0;border-radius:99px;background:linear-gradient(90deg,#c19a3d,#e3c878,#c19a3d)}
+.info-sec p{font-size:16px;line-height:1.85;color:#44403c;margin-top:12px}
+.step-row{display:flex;gap:12px;margin-top:16px}
+.step-num{flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#8a1c2e,#6d1020);color:#f6d9a8;font-weight:700;display:flex;align-items:center;justify-content:center;border:1px solid #e3c878}
+.step-row h3{font-size:16.5px;font-weight:700;color:#6d1020}
+.step-row p{margin-top:3px;font-size:15.5px;line-height:1.75}
+.note-box{background:#fdf0d2;border:1px solid #ecd9ac;border-radius:12px;padding:11px 14px;font-size:15px;line-height:1.7;color:#5b4632;margin-top:16px}
+.cta-up{display:block;text-align:center;margin-top:18px;background:linear-gradient(90deg,#c2183f,#ef6a8a);color:#fff;font-weight:700;font-size:16.5px;padding:13px 16px;border-radius:14px;border:1px solid rgba(227,200,120,.95);box-shadow:0 8px 22px rgba(194,24,63,.28),0 0 20px rgba(212,175,55,.65)}
+.cta-up.big{font-size:18px;padding:16px}
+.review-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px 2px 6px;scrollbar-width:none}
+.review-track::-webkit-scrollbar{display:none}
+.review-card{flex:0 0 74%;scroll-snap-align:center;background:#fff;border:1px solid #ecd9ac;border-radius:16px;padding:18px;box-shadow:0 6px 18px rgba(109,16,32,.06)}
+.review-stars{color:#c19a3d;font-size:19px;letter-spacing:2px}
+.review-card img{width:100%;border-radius:12px;margin-bottom:12px}
+.review-name{font-weight:700;color:#6d1020;margin-top:10px;font-size:15.5px}
+.review-dots{text-align:center;margin-top:8px}
+.review-dots span{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ecd9ac;margin:0 3px}
+.review-dots span.on{background:#c2183f}
+.review-nav{display:flex;justify-content:center;gap:12px;margin-top:10px}
+.review-nav button{width:42px;height:42px;border-radius:50%;background:#fff;border:1.5px solid #c19a3d;color:#6d1020;font-size:20px;font-weight:700}
+.faq-item{background:#fff;border:1px solid #ecd9ac;border-radius:14px;margin-top:12px;overflow:hidden}
+.faq-q{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:15px 16px;font-size:16px;font-weight:600;color:#6d1020;background:none;border:0;cursor:pointer}
+.faq-icon{flex:0 0 38px;width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fdf0d2,#ecd9ac);display:flex;align-items:center;justify-content:center;font-size:18px}
+.faq-arrow{flex:0 0 36px;width:36px;height:36px;margin-left:auto;border-radius:50%;background:linear-gradient(145deg,#8a1c2e,#6d1020);color:#f6d9a8;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:700;transition:.3s;border:1px solid #e3c878}
+.faq-item.open .faq-arrow{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 16px 16px 66px;font-size:15.5px;line-height:1.8;color:#44403c}
+.faq-item.open .faq-a{display:block}
+#allReviewsModal{backdrop-filter:blur(3px);background:rgba(42,10,16,.55)}
+@media(min-width:640px){.review-card{flex-basis:46%}}
+@media(min-width:900px){.review-card{flex-basis:31.5%}}
+.track-box{display:flex;gap:8px;margin-top:16px}.track-box input{flex:1;min-width:0;border:1px solid #ecd9ac;border-radius:12px;padding:12px 14px;background:#fff}.track-box button{flex:0 0 auto;background:linear-gradient(90deg,#c2183f,#ef6a8a);color:#fff;font-weight:700;border:1px solid rgba(227,200,120,.95);border-radius:12px;padding:12px 18px;box-shadow:0 6px 16px rgba(194,24,63,.25),0 0 14px rgba(212,175,55,.55)}#prasadResult{margin-top:12px;font-size:15.5px;line-height:1.75;color:#44403c}
 </style></head>
 <body class="bg-gradient-to-b from-amber-50 to-white min-h-screen text-slate-800 flex flex-col">
 <header id="siteHeader" class="site-header"><div class="site-header-inner"><div class="site-logo"><img src="images/logo.png" class="w-full h-full object-cover"></div><div><h1 class="site-title">Tara Seva</h1><p class="site-tagline">মা তারার আশীর্বাদ পৌঁছায় ভক্তের কাছে</p></div></div></header>
@@ -116,7 +158,7 @@ input,select,textarea{font-size:17.5px}
 <p style="text-align:center;font-size:15px;color:#444;line-height:22px">মা তারার পবিত্র জগতে আপনাকে স্বাগতম! নিচ থেকে আপনার পছন্দের পূজা বেছে নিন। একসাথে সর্বোচ্চ 5 জনের নাম ও গোত্র দিন, নিরাপদে পেমেন্ট করুন এবং মা তারার আশীর্বাদ লাভ করুন। প্রসাদ বক্সসহ পূজাগুলোতে সম্পূর্ণ ফ্রি হোম ডেলিভারি পাবেন।</p>
 <div style="background:#e8f5e9;border:1px solid #c8e6c9;padding:10px 12px;border-radius:8px;font-size:16px;margin:14px 0">✅ বুকিং সম্পন্ন হলেই <b>WhatsApp-এ কনফার্মেশন</b> পাবেন</div>
 <div class="trust-strip"><div class="trust-item">😊 3k+ খুশি ভক্ত</div><div class="trust-item">🔒 100% নিরাপদ পেমেন্ট</div><div class="trust-item">⭐ 4.9/5 রেটিং</div><div class="trust-item">🙏 3k+ পূজা সম্পন্ন</div></div></section>
-<div id="step1Wrapper"><section class="bg-white rounded-2xl shadow p-3 sm:p-5 mb-4 premium-section"><p class="text-sm font-semibold mb-3">পূজা বেছে নিন:</p>
+<div id="step1Wrapper"><section id="pujaCards" class="bg-white rounded-2xl shadow p-3 sm:p-5 mb-4 premium-section"><p class="text-sm font-semibold mb-3">পূজা বেছে নিন:</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 <div class="puja-wrapper" data-wrapper="puja1"><div class="puja-card rounded-2xl p-4" data-puja="puja1"><div class="selected-tick">✓</div><span class="puja-badge">সবচেয়ে জনপ্রিয়</span><div class="puja-head"><h3 class="puja-name">🪔 বিশেষ সংকল্প ও অঞ্জলি পূজা 🙏</h3> <span class="puja-price">- ₹651/-</span></div><p class="puja-desc">নাম ও গোত্র দিয়ে পুরো পরিবারের জন্য মা তারার চরণে সংকল্প এবং পুরোহিতদের দ্বারা অঞ্জলি পূজা।</p><div class="card-detail"><span class="card-detail-title">🌸পূজার উপকরণ</span> <span class="ingredient-line">- নাম ও গোত্র, জবা ফুল, ফল, সিঁদুর, আলতা, চুনরি, সুগন্ধি তেল, ধাগা, প্যাঁড়া</span></div><div class="card-detail"><div class="card-detail-title">📦 কুরিয়ারে বাড়িতে যা পাঠানো হবে (ফ্রি ডেলিভারি)</div><ol class="courier-list"><li>শুকনো প্রসাদ</li><li>চুনরি</li><li>ধাগা</li><li>পুষ্প আশীর্বাদ</li><li>সিঁদুর তিলক</li><li>যজ্ঞের তিলক</li><li>প্যাঁড়া/ দানা মিষ্টান্ন</li><li>পূজো অনুযায়ী অন্যান্য সামগ্রী</li></ol></div><button class="select-btn w-full mt-4 text-white py-2.5 rounded-xl font-bold text-sm">পূজো নিবেদন করুন</button></div><div class="inline-form-slot" data-slot="puja1"></div></div>
 <div class="puja-wrapper" data-wrapper="puja2"><div class="puja-card rounded-2xl p-4" data-puja="puja2"><div class="selected-tick">✓</div><span class="puja-badge">সেরা ও শক্তিশালী</span><div class="puja-head"><h3 class="puja-name">🪔 সংকল্প অঞ্জলি ও যজ্ঞাহুতি পূজা 🙏</h3> <span class="puja-price">- ₹1111/-</span></div><p class="puja-desc">আপনার বড় মনস্কামনা পূরণে নাম ও গোত্র দিয়ে পুরো পরিবারের জন্য মা তারার চরণে সংকল্প এবং পুরোহিত দ্বারা অঞ্জলি ও যজ্ঞে আহুতি পূজা।</p><div class="card-detail"><span class="card-detail-title">🌸পূজার উপকরণ</span> <span class="ingredient-line">- নাম ও গোত্র, জবা ফুল, ফল, সিঁদুর, আলতা, চুনরি, সুগন্ধি তেল, ধাগা, প্যাঁড়া, কারণ, যৌথ যজ্ঞের সামগ্রী</span></div><div class="card-detail"><div class="card-detail-title">📦 কুরিয়ারে বাড়িতে যা পাঠানো হবে (ফ্রি ডেলিভারি)</div><ol class="courier-list"><li>শুকনো প্রসাদ</li><li>চুনরি</li><li>ধাগা</li><li>পুষ্প আশীর্বাদ</li><li>সিঁদুর তিলক</li><li>যজ্ঞের তিলক</li><li>প্যাঁড়া/ দানা মিষ্টান্ন</li><li>পূজো অনুযায়ী অন্যান্য সামগ্রী</li><li>মা তারার ছবি</li></ol></div><button class="select-btn w-full mt-4 text-white py-2.5 rounded-xl font-bold text-sm">পূজো নিবেদন করুন</button></div><div class="inline-form-slot" data-slot="puja2"></div></div>
@@ -143,8 +185,67 @@ input,select,textarea{font-size:17.5px}
 <div><label class="block text-sm font-medium mb-1">পিন কোড</label><input id="pinCodeField" class="w-full border border-gray-300 rounded-md p-3 input-focus" placeholder="6 সংখ্যার পিন কোড লিখুন" maxlength="6"></div>
 <button type="button" id="payBtn" class="w-full bg-amber-600 text-white font-bold py-3.5 rounded-xl">পেমেন্ট করে পুজো নিবেদন করুন</button>
 <button type="button" id="backBtn" class="w-full bg-white border border-amber-300 font-semibold py-2.5 rounded-xl">← ফিরে যান</button>
-</div></section></div></div>
-<footer class="bg-slate-950 text-slate-300 mt-10"><div class="max-w-5xl mx-auto px-6 py-10"><div class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-sm">
+</div></section></div><div id="infoWrap"><nav class="info-nav" id="infoNav"><a href="#howToBook">কীভাবে বুক করবেন</a><a href="#reviews">মতামত</a><a href="#faq">প্রশ্নোত্তর</a><a href="#maaTara">মা তারা</a><a href="#bamdev">বামদেব</a><a href="#mandir">মন্দির</a><a href="#history">ইতিহাস</a><a href="#afterBooking">বুকিংয়ের পর</a><a href="#contactFooter">যোগাযোগ</a></nav>
+<section class="info-sec" id="howToBook"><h2>কীভাবে বুক করবেন</h2>
+<div class="step-row"><div class="step-num">1</div><div><h3>আপনার পূজাটি বেছে নিন</h3><p>ওপরে তিনটি পূজা আছে। আপনার শ্রদ্ধা, মনস্কামনা ও প্রার্থনা অনুযায়ী যেটি মনের সঙ্গে মেলে, সেই পূজার <b>“পূজো নিবেদন করুন”</b> বাটনে চাপ দিন।</p></div></div>
+<div class="step-row"><div class="step-num">2</div><div><h3>আপনার তথ্য লিখুন</h3><p>নিচে লেখার ঘর আসবে। প্রথমে <b>WhatsApp নম্বর</b>, তারপর মায়ের কাছে আপনার <b>মনস্কামনা বা প্রার্থনা</b>, শেষে যার নামে পূজা হবে তার <b>নাম ও গোত্র</b> লিখুন। সব হলে <b>“পরবর্তী”</b> বাটনে চাপ দিন।</p></div></div>
+<div class="step-row"><div class="step-num">3</div><div><h3>ঠিকানা লিখুন</h3><p>প্রসাদ পাঠানোর জন্য পরপর লিখুন: <b>যোগাযোগের ফোন নম্বর</b> (WhatsApp নম্বরের মতোই হলে ফাঁকা রাখুন), <b>ইমেইল</b> (না দিলেও চলবে), <b>গ্রাম / শহর</b>, <b>ল্যান্ডমার্ক</b>, <b>জেলা</b>, <b>রাজ্য</b> বেছে নিন, শেষে <b>পিন কোড</b>।</p></div></div>
+<div class="step-row"><div class="step-num">4</div><div><h3>পেমেন্ট করে সম্পন্ন করুন</h3><p><b>“পেমেন্ট করে পুজো নিবেদন করুন”</b> বাটনে চাপ দিয়ে একটু অপেক্ষা করুন, পেমেন্টের পেজ খুলবে। PhonePe, Google Pay বা অন্য UPI অ্যাপ, কার্ড অথবা নেট ব্যাংকিং, পছন্দমতো উপায়ে পেমেন্ট করলেই পূজা নিবেদন সম্পন্ন।</p></div></div>
+<div class="note-box">🙏 <b>নাম সংকল্প পূজায় ঠিকানা লাগবে না</b>, সরাসরি পেমেন্টে চলে যাবেন। অন্য পূজাতেও ঠিকানা এখন না দিলে পেমেন্ট আটকাবে না, পরে আমরা যোগাযোগ করে নিয়ে নেবো।</div>
+<a class="cta-up" href="#pujaCards" onclick="return goPuja()">এবার আপনার পূজাটি বেছে নিন ↑</a></section>
+<section class="info-sec" id="reviews"><h2>ভক্তদের মুখে মায়ের কৃপার কথা</h2>
+<div id="reviewTrack" class="review-track"></div><div id="reviewDots" class="review-dots"></div>
+<div class="review-nav"><button type="button" onclick="slideReview(-1)" aria-label="আগের মতামত">‹</button><button type="button" onclick="slideReview(1)" aria-label="পরের মতামত">›</button></div>
+<button type="button" id="allReviewsBtn" class="cta-up" style="width:100%;background:#fff;color:#6d1020;box-shadow:none" onclick="openAllReviews()">সব মতামত দেখুন</button>
+<a class="cta-up" href="#pujaCards" onclick="return goPuja()">আপনিও পূজা নিবেদন করুন ↑</a></section>
+<section class="info-sec" id="faq"><h2>সাধারণ প্রশ্নোত্তর</h2>
+<!-- নতুন প্রশ্ন যোগ করতে নিচের একটা faq-item ব্লক কপি করে এখানে বসিয়ে লেখা বদলে দিলেই হবে -->
+<div class="faq-item"><button type="button" class="faq-q" onclick="toggleFaq(this)"><span class="faq-icon">🙏</span>বাড়িতে বসে পূজা দিলে কি সত্যিই মন্দিরে পূজা হবে?<span class="faq-arrow">⌄</span></button><div class="faq-a">হ্যাঁ। তারাপীঠে মা তারার মন্দিরেই আপনার নাম, গোত্র ও মনস্কামনা জানিয়ে সংকল্প করে পূজা দেওয়া হয়।</div></div>
+<div class="faq-item"><button type="button" class="faq-q" onclick="toggleFaq(this)"><span class="faq-icon">📸</span>পূজা হয়েছে বুঝবো কীভাবে?<span class="faq-arrow">⌄</span></button><div class="faq-a">পূজার প্রমাণ ছবি 48 ঘণ্টার মধ্যে আপনার WhatsApp-এ পাঠিয়ে দেওয়া হবে।</div></div>
+<div class="faq-item"><button type="button" class="faq-q" onclick="toggleFaq(this)"><span class="faq-icon">📦</span>প্রসাদ বাড়িতে পৌঁছতে কতদিন লাগবে?<span class="faq-arrow">⌄</span></button><div class="faq-a">পূজার পর কুরিয়ারে পাঠানো হয়, সাধারণত 5-7 কার্যদিবসে বাড়িতে পৌঁছে যায়। Tracking ID WhatsApp-এ জানিয়ে দেওয়া হবে।</div></div>
+<div class="faq-item"><button type="button" class="faq-q" onclick="toggleFaq(this)"><span class="faq-icon">🏠</span>ঠিকানা এখন না দিলে কি বুকিং হবে?<span class="faq-arrow">⌄</span></button><div class="faq-a">হ্যাঁ, হবে। ঠিকানা ফাঁকা থাকলেও পেমেন্ট আটকাবে না। পরে আমরা WhatsApp-এ যোগাযোগ করে ঠিকানা নিয়ে নেবো। নাম সংকল্প পূজায় ঠিকানাই লাগে না।</div></div>
+<div class="faq-item"><button type="button" class="faq-q" onclick="toggleFaq(this)"><span class="faq-icon">👨‍👩‍👧</span>একসঙ্গে কজনের নাম দেওয়া যাবে?<span class="faq-arrow">⌄</span></button><div class="faq-a">একটি পূজায় সর্বোচ্চ 5 জনের নাম ও গোত্র দেওয়া যাবে। গোত্র না জানা থাকলে ফাঁকা রাখলেও চলবে।</div></div>
+<div class="faq-item"><button type="button" class="faq-q" onclick="toggleFaq(this)"><span class="faq-icon">🔒</span>পেমেন্ট করা কি নিরাপদ?<span class="faq-arrow">⌄</span></button><div class="faq-a">হ্যাঁ, পেমেন্ট Razorpay-এর নিরাপদ পেজে হয়। UPI, কার্ড বা নেট ব্যাংকিং, সব উপায়েই করা যাবে। কোথাও আটকে গেলে ওপরে দেওয়া নম্বরে কল বা WhatsApp করুন, আমরা সাহায্য করবো।</div></div>
+<a class="cta-up" href="#pujaCards" onclick="return goPuja()">এবার পূজা বুক করুন ↑</a></section>
+<section class="info-sec" id="maaTara"><h2>মা তারা, তারাপীঠের অধিষ্ঠাত্রী</h2>
+<p>দশমহাবিদ্যার দ্বিতীয় মহাবিদ্যা মা তারা। তারাপীঠে মা বিরাজ করেন স্নেহময়ী জননীর রূপে, যিনি ভক্তের সব বিপদ-আপদ থেকে রক্ষা করেন, তাই তাঁর আরেক নাম তারিণী।</p>
+<p>তারাপীঠ একান্ন সতীপীঠের অন্যতম পবিত্র পীঠ। এখানে মা তারা রূপে বিরাজ করেন, ভক্তের সব বিপদ থেকে যিনি ত্রাণ করেন, তিনিই তারা।</p>
+<p>মায়ের মূর্তি এখানে অন্যরকম। গর্ভগৃহে মা আছেন শিলামূর্তিতে, কোলে শিবকে স্তন্যপান করাচ্ছেন জননীর স্নেহে। এই রূপেই মা ভক্তের কাছে সবচেয়ে আপন, তিনি শুধু দেবী নন, তিনি মা।</p>
+<p>যুগ যুগ ধরে কত ভক্ত মায়ের চরণে মনস্কামনা জানিয়ে ফল পেয়েছেন, তার হিসাব নেই। আজও প্রতিদিন হাজার হাজার ভক্ত মায়ের দরজায় এসে দাঁড়ান একটাই বিশ্বাস নিয়ে, মা কাউকে ফেরান না।</p>
+<a class="cta-up" href="#pujaCards" onclick="return goPuja()">মায়ের চরণে আপনার পূজাটি পাঠান ↑</a></section>
+<section class="info-sec" id="bamdev"><h2>সাধক বামাক্ষ্যাপা, মায়ের পাগল ছেলে</h2>
+<p>তারাপীঠের কথা উঠলেই যাঁর নাম সবার আগে আসে, তিনি সাধক বামাক্ষ্যাপা, ভক্তের কাছে বামদেব।</p>
+<p>ছোটবেলা থেকেই মায়ের প্রতি তাঁর টান ছিল অসীম। সংসারের মায়া ছেড়ে তিনি এসে আশ্রয় নেন তারাপীঠের মহাশ্মশানে, মায়ের মন্দিরের পাশেই। সেখানেই তাঁর সাধনা, সেখানেই তাঁর সিদ্ধি।</p>
+<p>বামদেব মাকে ডাকতেন “বড়মা” বলে। তাঁর কাছে মা ছিলেন ঘরের মা, তাই তাঁর আচরণে ছিল ছেলের আবদার, ছেলের অভিমান। প্রচলিত আছে, মন্দিরে মায়ের ভোগ আগে বামদেবকে খাইয়ে তারপর মাকে দেওয়ার রীতি তাঁর সময় থেকেই চালু হয়।</p>
+<p>আজও তারাপীঠে গেলে ভক্তরা আগে মায়ের দর্শন করেন, তারপর যান বামদেবের সমাধি মন্দিরে প্রণাম করতে। মা আর ছেলে, দুজনকে একসঙ্গে না দেখলে তারাপীঠ দর্শন সম্পূর্ণ হয় না।</p>
+<a class="cta-up" href="#pujaCards" onclick="return goPuja()">বামদেবের আশীর্বাদ নিয়ে পূজা বুক করুন ↑</a></section>
+<section class="info-sec" id="mandir"><h2>পবিত্র সতীপীঠ তারাপীঠ</h2>
+<p>বীরভূম জেলার রামপুরহাটের কাছে, দ্বারকা নদীর তীরে অবস্থিত তারাপীঠ। এটি একান্ন সতীপীঠের অন্যতম পবিত্র পীঠ।</p>
+<p>মন্দিরের পাশেই রয়েছে মহাশ্মশান, যেখানে যুগ যুগ ধরে সাধকরা সাধনা করে এসেছেন। এই শ্মশানই তারাপীঠের প্রাণ, এখানেই বামদেব সিদ্ধিলাভ করেছিলেন বলে বিশ্বাস করা হয়।</p>
+<p>মন্দির চত্বরে মায়ের মন্দির ছাড়াও রয়েছে বামদেবের সমাধি, জীবিত কুণ্ড, আর দ্বারকা নদী। ভক্তরা নদীতে স্নান করে, মায়ের দর্শন করে, শ্মশানে প্রণাম জানিয়ে ফেরেন।</p>
+<p>সারা বছরই এখানে ভক্তের ভিড় থাকে, তবে কৌশিকী অমাবস্যায় তারাপীঠে লক্ষ লক্ষ ভক্তের সমাগম হয়।</p>
+<a class="cta-up" href="#pujaCards" onclick="return goPuja()">তারাপীঠে আপনার নামে পূজা দিন ↑</a></section>
+<section class="info-sec" id="history"><h2>শত শত বছরের ঐতিহ্য</h2>
+<p>তারাপীঠের ইতিহাস বহু প্রাচীন। লোকবিশ্বাস অনুযায়ী, মহর্ষি বশিষ্ঠ এখানে মা তারার সাধনা করে সিদ্ধিলাভ করেছিলেন। সেই থেকে এই স্থান সাধকদের কাছে মহাপীঠ হিসেবে পরিচিত।</p>
+<p>পরবর্তীকালে নাটোরের রাজপরিবারের পৃষ্ঠপোষকতায় এখানে মন্দির নির্মিত হয় এবং মায়ের নিত্যপূজার ব্যবস্থা চালু হয়। রাজা রামকৃষ্ণের সময়ে তারাপীঠের খ্যাতি চারদিকে ছড়িয়ে পড়ে বলে জানা যায়।</p>
+<p>উনিশ শতকে বামাক্ষ্যাপার আবির্ভাবের পর তারাপীঠের নাম ঘরে ঘরে পৌঁছে যায়। তাঁর অলৌকিক লীলার কথা শুনে দূর-দূরান্ত থেকে ভক্তরা আসতে শুরু করেন।</p>
+<p>আজও সেই ঐতিহ্য একইভাবে চলছে। প্রতিদিন শাস্ত্র মেনে মায়ের পূজা, আরতি আর ভোগ হয়, ঠিক যেভাবে শত শত বছর ধরে হয়ে আসছে।</p>
+<a class="cta-up" href="#pujaCards" onclick="return goPuja()">এই পবিত্র পীঠে আপনার মনস্কামনা জানান ↑</a></section>
+<section class="info-sec" id="afterBooking"><h2>বুকিংয়ের পর ধাপে ধাপে যা হবে</h2>
+<div class="step-row"><div class="step-num">1</div><div><h3>ধন্যবাদ মেসেজ পাবেন</h3><p>বুকিং সম্পূর্ণ হলেই WhatsApp-এ আপনার Booking ID সহ ধন্যবাদ মেসেজ যাবে।</p></div></div>
+<div class="step-row"><div class="step-num">2</div><div><h3>আপনার নামে সংকল্প হবে</h3><p>পূজার দিন মন্দিরে আপনার নাম, গোত্র ও মনস্কামনা জানিয়ে সংকল্প করা হবে।</p></div></div>
+<div class="step-row"><div class="step-num">3</div><div><h3>পূজার ছবি পাবেন</h3><p>পূজা সম্পন্ন হলে WhatsApp-এ ছবি পাঠানো হবে, আপনি নিজে দেখতে পারবেন।</p></div></div>
+<div class="step-row"><div class="step-num">4</div><div><h3>প্রসাদ রওনা হবে</h3><p>651 ও 1111 টাকার পূজার প্রসাদ কুরিয়ারে পাঠানো হবে, Tracking ID-ও WhatsApp-এ জানিয়ে দেওয়া হবে।</p></div></div>
+<div class="step-row"><div class="step-num">5</div><div><h3>বাড়িতে পৌঁছবে</h3><p>কয়েক দিনের মধ্যে প্রসাদ আপনার বাড়িতে পৌঁছে যাবে।</p></div></div>
+<div class="step-row"><div class="step-num">6</div><div><h3>মায়ের আশীর্বাদ গ্রহণ করুন</h3><p>প্রসাদ বাড়িতে পৌঁছলে মায়ের পুষ্প ও প্রসাদ মাথায় ছুঁইয়ে, মায়ের আশীর্বাদ গ্রহণ করুন।</p></div></div>
+<a class="cta-up big" href="#pujaCards" onclick="return goPuja()">মায়ের পুষ্পাঞ্জলি ও প্রসাদ পেতে এখনই পূজা নিবেদন করুন ↑</a></section>
+<section class="info-sec" id="prasadTrack"><h2>আপনার প্রসাদ কোথায় আছে দেখুন</h2>
+<p style="text-align:center">পূজার পর প্রসাদ কুরিয়ারে রওনা হলে এখান থেকে দেখতে পারবেন প্রসাদ এখন কোথায় পৌঁছেছে। আপনার Booking ID অথবা WhatsApp নম্বরটা লিখুন।</p>
+<div class="track-box"><input id="prasadInput" placeholder="Booking ID বা WhatsApp নম্বর"><button type="button" onclick="trackPrasad()">দেখুন</button></div>
+<div id="prasadResult"></div></section>
+<div id="allReviewsModal" class="fixed inset-0 hidden z-50 flex items-center justify-center p-4"><div class="bg-white rounded-2xl max-w-md w-full max-h-[90vh] overflow-hidden pop-enter" style="border:1.5px solid #e3c878"><div class="flex justify-between items-center p-5 border-b"><h3 class="font-extrabold text-lg" style="color:#6d1020">সব ভক্তদের মতামত</h3><button type="button" onclick="document.getElementById('allReviewsModal').classList.add('hidden')" class="text-2xl leading-none">&times;</button></div><div id="allReviewsList" class="p-5 overflow-y-auto max-h-[72vh] space-y-4"></div></div></div>
+</div></div>
+<footer id="contactFooter" class="bg-slate-950 text-slate-300 mt-10"><div class="max-w-5xl mx-auto px-6 py-10"><div class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-sm">
 <div><div class="flex items-center gap-3 mb-3"><img src="images/logo.png" class="w-10 h-10 rounded-full object-cover"><span class="text-lg font-extrabold text-white">Tara Seva</span></div><p class="text-xs text-slate-400">Bringing Maa Tara's blessings to your doorstep with authentic Vedic pujas performed at sacred Tarapith, West Bengal.</p><button type="button" id="openTrackBtn" class="mt-4 text-xs text-amber-400 border border-slate-700 rounded-full px-4 py-2">আপনার বুকিং দেখুন</button></div>
 <div><h5 class="text-white font-bold mb-3 uppercase">Policies</h5><ul class="space-y-2 text-xs"><li><a href="#" onclick="openPolicy('terms');return false">Terms &amp; Conditions</a></li><li><a href="#" onclick="openPolicy('privacy');return false">Privacy Policy</a></li><li><a href="#" onclick="openPolicy('refund');return false">Refund &amp; Cancellation Policy</a></li><li><a href="#" onclick="openPolicy('shipping');return false">Shipping &amp; Delivery Policy</a></li></ul></div>
 <div><h5 class="text-white font-bold mb-3 uppercase">Contact Us</h5><p class="text-xs text-slate-400">Tarapith, West Bengal, India</p><a href="tel:+917001531377" class="text-amber-400 font-semibold text-xs">Call: +91 7001531377</a><div class="flex gap-3 mt-4"><a href="https://www.facebook.com/TarapithTaraSeva/" target="_blank" class="social-btn social-fb" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg><span>Facebook</span></a><a href="https://www.instagram.com/tarasevaig/" target="_blank" class="social-btn social-ig" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6zm6.9-.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0zM12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.3 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.6-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.3-3.9-3.9C4.2 14.8 4.2 14.5 4.2 12s0-2.8.1-3.8c.1-2.6 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-3.4.2-5.2 2-5.4 5.4 0 1-.1 1.3-.1 4s0 3 .1 4c.2 3.4 2 5.2 5.4 5.4 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.4-.2 5.2-2 5.4-5.4.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.4-2-5.2-5.4-5.4-1-.1-1.3-.1-3.9-.1z"/></svg><span>Instagram</span></a><a href="https://wa.me/917001531377" target="_blank" class="social-btn social-wa" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg><span>WhatsApp</span></a></div></div>
@@ -197,6 +298,41 @@ const policyData={terms:"<p>Tara Seva তারাপীঠে অনলাই�
 function openPolicy(t){$("policyTitle").innerText={terms:"শর্তাবলী",privacy:"গোপনীয়তা নীতি",refund:"রিফান্ড নীতি",shipping:"শিপিং নীতি"}[t];$("policyContent").innerHTML=policyData[t];$("policyModal").classList.remove("hidden")}
 function closePolicy(){$("policyModal").classList.add("hidden")}
 document.addEventListener("click",e=>{if(e.target.id==="policyModal")closePolicy()});
+/* ===== Info sections: nav, reviews (future-ready) ===== */
+/* ঠিকানার ধাপ খুললেই নিচের অংশ লুকিয়ে যাবে, ফিরলে আবার আসবে */
+(function(){var s2=document.getElementById("step2Wrapper");function sync(){document.body.classList.toggle("address-open",!s2.classList.contains("hidden"))}new MutationObserver(sync).observe(s2,{attributes:true,attributeFilter:["class"]});sync()})();
+function goPuja(){var s2=document.getElementById("step2Wrapper");if(!s2.classList.contains("hidden")){s2.classList.add("hidden");document.getElementById("step1Wrapper").classList.remove("hidden")}setTimeout(function(){document.getElementById("pujaCards").scrollIntoView({behavior:"smooth",block:"start"})},60);return false}
+/* মতামত পরে Sheet থেকে আসবে: নতুনটা সবার আগে, ক্রম প্যানেল থেকে বদলানো যাবে।
+   প্রতিটা মতামত: {name:"", place:"", stars:5, text:"", photo:""} */
+var REVIEWS=[];
+function reviewCard(r){var stars="★★★★★".slice(0,r.stars)+"☆☆☆☆☆".slice(0,5-r.stars);
+ return '<div class="review-card">'+(r.photo?'<img src="'+r.photo+'" alt="">':'')+'<div class="review-stars">'+stars+'</div><p style="margin-top:8px">“'+r.text+'”</p><div class="review-name">— '+r.name+(r.place?', '+r.place:'')+'</div></div>'}
+function renderReviews(){var track=document.getElementById("reviewTrack"),dots=document.getElementById("reviewDots");
+ if(!REVIEWS.length){track.innerHTML='<div class="review-card" style="text-align:center"><div class="review-stars">★★★★★</div><p>ভক্তদের মতামত শীঘ্রই এখানে দেখা যাবে।</p><div class="review-name">🙏 জয় মা তারা</div></div>';dots.innerHTML="";document.getElementById("allReviewsBtn").style.display="none";return}
+ track.innerHTML=REVIEWS.map(reviewCard).join("");
+ dots.innerHTML=REVIEWS.map(function(_,i){return '<span class="'+(i===0?"on":"")+'"></span>'}).join("");
+ track.onscroll=function(){var i=Math.round(track.scrollLeft/(track.children[0].offsetWidth+12));dots.querySelectorAll("span").forEach(function(d,j){d.classList.toggle("on",j===i)})}}
+function slideReview(dir){var track=document.getElementById("reviewTrack");if(track.children.length)track.scrollBy({left:dir*(track.children[0].offsetWidth+12),behavior:"smooth"})}
+function openAllReviews(){document.getElementById("allReviewsList").innerHTML=REVIEWS.map(reviewCard).join("");document.getElementById("allReviewsModal").classList.remove("hidden")}
+function toggleFaq(btn){var item=btn.parentNode,was=item.classList.contains("open");document.querySelectorAll(".faq-item.open").forEach(function(x){x.classList.remove("open")});if(!was)item.classList.add("open")}
+/* প্রসাদ ট্র্যাকিং: কাল Sheet-এ TRACKING ID, COURIER NAME, DISPATCH DATE যোগ হলে
+   Apps Script-এ action:"track_prasad" চালু হবে, তখন এখান থেকে সরাসরি দেখাবে। */
+function trackPrasad(){var v=document.getElementById("prasadInput").value.trim(),box=document.getElementById("prasadResult");
+ if(!v){box.textContent="আগে Booking ID বা WhatsApp নম্বরটা লিখুন।";return}
+ box.textContent="খোঁজা হচ্ছে...";
+ api({action:"track_prasad",query:v}).then(function(r){
+  if(r&&r.ok&&r.tracking_id){box.innerHTML="📦 কুরিয়ার: <b>"+(r.courier||"")+"</b><br>Tracking ID: <b>"+r.tracking_id+"</b>"+(r.dispatch_date?"<br>রওনা হয়েছে: "+r.dispatch_date:"")+(r.track_url?'<br><a href="'+r.track_url+'" target="_blank" style="color:#c2183f;font-weight:700">কুরিয়ারের পেজে দেখুন →</a>':"")}
+  else if(r&&r.ok){box.textContent="আপনার প্রসাদ এখনো রওনা হয়নি। রওনা হলেই Tracking ID WhatsApp-এ পাঠিয়ে দেওয়া হবে।"}
+  else{box.textContent="এখনো প্রসাদের তথ্য এখানে ওঠেনি। Tracking ID পেলেই WhatsApp-এ জানিয়ে দেওয়া হবে।"}
+ }).catch(function(){box.textContent="এখন দেখা যাচ্ছে না, একটু পরে আবার চেষ্টা করুন।"})}
+renderReviews();
+(function(){var nav=document.getElementById("infoNav"),links=nav.querySelectorAll("a");
+ links.forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var el=document.querySelector(a.getAttribute("href"));if(el)el.scrollIntoView({behavior:"smooth",block:"start"})})});
+ var secs=[].map.call(links,function(a){return document.querySelector(a.getAttribute("href"))});
+ addEventListener("scroll",function(){var y=scrollY+160,show=document.getElementById("howToBook").getBoundingClientRect().top<innerHeight*.85;
+  nav.classList.toggle("show",show);var cur=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});
+  links.forEach(function(a,i){a.classList.toggle("active",i===cur);if(i===cur)a.scrollIntoView({block:"nearest",inline:"center",behavior:"smooth"})})},{passive:true})})();
+
 </script>
 <a href="https://wa.me/917001531377" class="whatsapp-float" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"></a>
 </body></html>
