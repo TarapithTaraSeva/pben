@@ -81,13 +81,40 @@ a[href^="https://wa.me"]{box-shadow:0 6px 16px rgba(18,140,74,.30)}
 #step2Wrapper label{font-size:13px;margin-bottom:3px}
 #step2Wrapper .p-5{padding:14px 16px}
 #step2Wrapper .space-y-3\.5>*+*{margin-top:10px!important}
+
+/* ===== Text size increase only ===== */
+.site-tagline{font-size:.97rem}
+.site-header.scrolled .site-tagline{font-size:.74rem}
+.trust-item{font-size:15px;padding:7px 13px}
+.feature-title{font-size:13px}.feature-sub{font-size:12px}
+.puja-badge{font-size:12px;padding:4px 11px}
+.puja-name{font-size:18.5px}.puja-price{font-size:20px}
+.puja-desc{font-size:16.5px}
+.card-detail-title{font-size:16px}
+.ingredient-line{font-size:15.5px}.courier-list li{font-size:15.5px}
+.select-btn{font-size:17px!important}
+.error-inline{font-size:13px}
+#razorpayLoader h3{font-size:18.5px}
+.social-btn{font-size:12.5px;padding:8px 12px}
+#step2Wrapper input,#step2Wrapper select{font-size:16px}
+#step2Wrapper label{font-size:15px}
+.text-xs{font-size:13.5px!important;line-height:1.55}
+.text-sm{font-size:16px!important;line-height:1.55}
+.text-base{font-size:17.5px!important}
+.text-lg{font-size:19px!important}
+.text-xl{font-size:21px!important}
+.text-2xl{font-size:25px!important}
+input,select,textarea{font-size:17.5px}
+#nextBtn,#payBtn,#trackBtn,#backBtn,#customAlertOkBtn,#customAlertCancelBtn{font-size:17.5px}
+#policyContent{font-size:16px!important}
+@media(max-width:640px){.trust-item{font-size:13px;padding:7px 8px}}
 </style></head>
 <body class="bg-gradient-to-b from-amber-50 to-white min-h-screen text-slate-800 flex flex-col">
 <header id="siteHeader" class="site-header"><div class="site-header-inner"><div class="site-logo"><img src="images/logo.png" class="w-full h-full object-cover"></div><div><h1 class="site-title">Tara Seva</h1><p class="site-tagline">মা তারার আশীর্বাদ পৌঁছায় ভক্তের কাছে</p></div></div></header>
 <div class="max-w-3xl mx-auto px-3 sm:px-6 pb-6 pt-2 w-full flex-grow">
 <section class="bg-white rounded-2xl shadow p-3 sm:p-5 mb-4 premium-section"><div style="margin-bottom:12px;border-radius:16px;overflow:hidden;border:1px solid #fde68a"><img src="images/banner2.png" style="width:100%;display:block"></div>
-<p style="text-align:center;font-size:13px;color:#444;line-height:22px">মা তারার পবিত্র জগতে আপনাকে স্বাগতম! নিচ থেকে আপনার পছন্দের পূজা বেছে নিন। একসাথে সর্বোচ্চ 5 জনের নাম ও গোত্র দিন, নিরাপদে পেমেন্ট করুন এবং মা তারার আশীর্বাদ লাভ করুন। প্রসাদ বক্সসহ পূজাগুলোতে সম্পূর্ণ ফ্রি হোম ডেলিভারি পাবেন।</p>
-<div style="background:#e8f5e9;border:1px solid #c8e6c9;padding:10px 12px;border-radius:8px;font-size:14px;margin:14px 0">✅ বুকিং সম্পন্ন হলেই <b>WhatsApp-এ কনফার্মেশন</b> পাবেন</div>
+<p style="text-align:center;font-size:15px;color:#444;line-height:22px">মা তারার পবিত্র জগতে আপনাকে স্বাগতম! নিচ থেকে আপনার পছন্দের পূজা বেছে নিন। একসাথে সর্বোচ্চ 5 জনের নাম ও গোত্র দিন, নিরাপদে পেমেন্ট করুন এবং মা তারার আশীর্বাদ লাভ করুন। প্রসাদ বক্সসহ পূজাগুলোতে সম্পূর্ণ ফ্রি হোম ডেলিভারি পাবেন।</p>
+<div style="background:#e8f5e9;border:1px solid #c8e6c9;padding:10px 12px;border-radius:8px;font-size:16px;margin:14px 0">✅ বুকিং সম্পন্ন হলেই <b>WhatsApp-এ কনফার্মেশন</b> পাবেন</div>
 <div class="trust-strip"><div class="trust-item">😊 3k+ খুশি ভক্ত</div><div class="trust-item">🔒 100% নিরাপদ পেমেন্ট</div><div class="trust-item">⭐ 4.9/5 রেটিং</div><div class="trust-item">🙏 3k+ পূজা সম্পন্ন</div></div></section>
 <div id="step1Wrapper"><section class="bg-white rounded-2xl shadow p-3 sm:p-5 mb-4 premium-section"><p class="text-sm font-semibold mb-3">পূজা বেছে নিন:</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -158,7 +185,7 @@ function validBasic(){const d=collect();if(!selectedPuja){alertBox("অনুগ
 $("nextBtn").onclick=()=>{const d=validBasic();if(!d)return;pixel("InitiateCheckout",selectedPuja);if(selectedPuja==="puja3")startPayment(d);else{track("NEXT - ADDRESS STEP",100);$("step1Wrapper").classList.add("hidden");$("step2Wrapper").classList.remove("hidden");setTimeout(()=>$("step2Wrapper").scrollIntoView({behavior:"smooth",block:"start"}),60)}};
 $("backBtn").onclick=()=>{$("step2Wrapper").classList.add("hidden");$("step1Wrapper").classList.remove("hidden")};
 $("payBtn").onclick=()=>{const d=validBasic();if(d){pixel("InitiateCheckout",selectedPuja);startPayment(d)}};
-async function startPayment(d){$("razorpayLoader").classList.remove("hidden");try{const order=await api(Object.assign({action:"create_order",status:"initiated"},collect()));if(!order.ok)throw new Error(order.error||"Order hoyni");currentBookingId=order.booking_id;pixel("AddPaymentInfo",selectedPuja);const rzp=new Razorpay({key:order.key_id,amount:order.amount*100,currency:"INR",order_id:order.order_id,name:"Tara Seva",description:PUJAS[selectedPuja].title,prefill:{contact:"+91"+$("whatsappField").value.trim(),email:$("emailField").value.trim()},notes:{booking_id:currentBookingId,puja:PUJAS[selectedPuja].title},theme:{color:"#c2183f"},handler:async resp=>{$("razorpayLoader").classList.add("hidden");try{const v=await api(Object.assign({action:"verify_payment",booking_id:currentBookingId,payment_id:resp.razorpay_payment_id,razorpay_order_id:resp.razorpay_order_id,razorpay_signature:resp.razorpay_signature},collect()));if(!v.ok)throw new Error(v.error);pixel("Purchase",selectedPuja,{eventID:currentBookingId,order_id:currentBookingId});try{fbq("track","CompleteRegistration",{content_name:PUJAS[selectedPuja].title,status:"booked"})}catch(e){}const msg=encodeURIComponent("জয় মা তারা! নমস্কার, আমার পূজা বুকিং সম্পন্ন হয়েছে। আমার বুকিং আইডি: "+currentBookingId+", Puja: "+PUJAS[selectedPuja].title+", Amount: Rs "+PUJAS[selectedPuja].price);$("successBookingId").textContent=currentBookingId;$("successPujaLine").textContent=PUJAS[selectedPuja].title+" — ₹"+PUJAS[selectedPuja].price;$("successWhatsAppBtn").href="https://wa.me/917001531377?text="+msg;$("successModal").classList.remove("hidden")}catch(e){alertBox("পেমেন্ট হয়েছে, কিন্তু যাচাইয়ে সমস্যা হয়েছে। Booking ID "+currentBookingId+" নিয়ে WhatsApp-এ যোগাযোগ করুন।")}},modal:{ondismiss:()=>{$("razorpayLoader").classList.add("hidden");track("failed - user dismissed",100);alertBox("পেমেন্ট সম্পূর্ণ হয়নি। দয়া করে আবার চেষ্টা করুন।")}}});rzp.on("payment.failed",()=>{$("razorpayLoader").classList.add("hidden");track("failed",100)});rzp.open();setTimeout(()=>$("razorpayLoader").classList.add("hidden"),8000)}catch(e){$("razorpayLoader").classList.add("hidden");alertBox("কোনো সমস্যার কারণে পেমেন্ট শুরু হয়নি। কিছুক্ষণ পর আবার চেষ্টা করুন।")}}
+async function startPayment(d){$("razorpayLoader").classList.remove("hidden");try{const order=await api(Object.assign({action:"create_order",status:"initiated"},collect()));if(!order.ok)throw new Error(order.error||"Order hoyni");currentBookingId=order.booking_id;pixel("AddPaymentInfo",selectedPuja);const rzp=new Razorpay({key:order.key_id,amount:order.amount*100,currency:"INR",order_id:order.order_id,name:"Tara Seva",description:PUJAS[selectedPuja].title,prefill:{contact:"+91"+$("whatsappField").value.trim(),email:$("emailField").value.trim()},notes:{booking_id:currentBookingId,puja:PUJAS[selectedPuja].title},theme:{color:"#c2183f"},handler:async resp=>{$("razorpayLoader").classList.add("hidden");try{const v=await api(Object.assign({action:"verify_payment",booking_id:currentBookingId,payment_id:resp.razorpay_payment_id,razorpay_order_id:resp.razorpay_order_id,razorpay_signature:resp.razorpay_signature},collect()));if(!v.ok)throw new Error(v.error);pixel("Purchase",selectedPuja,{eventID:currentBookingId,order_id:currentBookingId});try{fbq("track","CompleteRegistration",{content_name:PUJAS[selectedPuja].title,status:"booked"})}catch(e){}const msg=encodeURIComponent("জয় মা তারা 🙏 নমস্কার, আমার পূজা বুকিং সম্পন্ন হয়েছে। আমার বুকিং আইডি: "+currentBookingId+", Puja: "+PUJAS[selectedPuja].title+", Amount: Rs "+PUJAS[selectedPuja].price);$("successBookingId").textContent=currentBookingId;$("successPujaLine").textContent=PUJAS[selectedPuja].title+" — ₹"+PUJAS[selectedPuja].price;$("successWhatsAppBtn").href="https://wa.me/917001531377?text="+msg;$("successModal").classList.remove("hidden")}catch(e){alertBox("পেমেন্ট হয়েছে, কিন্তু যাচাইয়ে সমস্যা হয়েছে। Booking ID "+currentBookingId+" নিয়ে WhatsApp-এ যোগাযোগ করুন।")}},modal:{ondismiss:()=>{$("razorpayLoader").classList.add("hidden");track("failed - user dismissed",100);alertBox("পেমেন্ট সম্পূর্ণ হয়নি। দয়া করে আবার চেষ্টা করুন।")}}});rzp.on("payment.failed",()=>{$("razorpayLoader").classList.add("hidden");track("failed",100)});rzp.open();setTimeout(()=>$("razorpayLoader").classList.add("hidden"),8000)}catch(e){$("razorpayLoader").classList.add("hidden");alertBox("কোনো সমস্যার কারণে পেমেন্ট শুরু হয়নি। কিছুক্ষণ পর আবার চেষ্টা করুন।")}}
 $("closeSuccessBtn").onclick=()=>$("successModal").classList.add("hidden");
 $("openTrackBtn").onclick=()=>{$("trackModal").classList.remove("hidden");setTimeout(()=>$("trackPhone").focus(),100)};
 $("closeTrackBtn").onclick=()=>$("trackModal").classList.add("hidden");
